@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Chef.Business/Chef.Business.csproj" />
+    <ProjectReference Include="../Chef.DataAccess/Chef.DataAccess.csproj" />
+  </ItemGroup>
+</Project>
